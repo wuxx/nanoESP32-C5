@@ -8,14 +8,14 @@ nanoESP32-C5
 
 # nanoESP32-C5 Introduce
 nanoESP32-C5 is ESP32-C5 dev board made by MuseLab, base on Expressif's ESP32-C5 Modules, with on-board usb-to-serial, TYPE-C, RGB LED, and the dual-USB include usb-to-serial and the USB ESP32-C5 itself, more convenient for development and test.  
-![nanoESP32-C5](https://github.com/wuxx/nanoesp32-c5/blob/master/doc/nanoESP32-C5-1.jpg)
+![nanoESP32-C5](https://github.com/wuxx/nanoesp32-c5/blob/main/doc/nanoESP32-C5-1.jpg)
 
 # Chip Diagram
 
-![nanoESP32-C5-Chip-Resource](https://github.com/wuxx/nanoesp32-c5/blob/master/doc/ESP32-C5.png)
+![nanoESP32-C5-Chip-Resource](https://github.com/wuxx/nanoesp32-c5/blob/main/doc/ESP32-C5.png)
 
 # Board Info
-![nanoESP32-Board-Info](https://github.com/wuxx/nanoesp32-c5/blob/master/doc/nanoESP32-C5-6.jpg)
+![nanoESP32-Board-Info](https://github.com/wuxx/nanoesp32-c5/blob/main/doc/nanoESP32-C5-6.jpg)
 
 # Demo
 The preset factory test firmware source code is located in the demo directory. and the firmware is in firmware directory, expected that the RGB LED should start to flash after power-on. One of the two TYPE-C interfaces is CH343 USB for debugging and downloading, and the other is the USB of ESP32-C6, how to compile the source code show here
